@@ -1,0 +1,39 @@
+Welcome to the MiniMoos wiki!
+
+# Features
+## No Addons
+* Fluid Moos that can have any fluid
+* Demon & Sacred Moos, they give items to increase the stats of fluid moos
+* Mini Wheat to breed them (useless without Tinker's Contruct Addon)
+* They can be healed with Golden Apples
+* Fluids can have their temperature adapted and spawn rate configured
+* Fluid Temperatures below water (300) only spawn in the end
+* Fluid Temperatures above or equal to lava (1300) only spawn in the nether
+* Fluid Temperatures between those two spawn in the overworld.
+* Demon Moo spawn in the nether and Sacred Moo in the overworld.
+* The max stats can be configured
+* There is a gamerule "spawnMiniMoos" that can be used to turn off their spawn.
+* The max delay and if they spawn ready to be milked can also be configured
+* The Fool Moo can be turned off or on (Feature inspired by foolcraft)
+* Fluid Moos are named based on their fluids
+
+## Tinker's Contruct
+* Allows cows to be breed to give alloy fluids (it only works with alloys that only require 2 fluids)
+* Alloy fluids can be disabled from spawning in the world
+
+## Mine Factory Reloaded
+* Works with the Rancher, the fluids go directly into the tank of the rancher (it doesn't work with buckets)
+* The rancher integration can be turned off
+* A harvest penalty can be turned on (With the penalty moos take twice as long to be ready when using a rancher)
+
+## Mine Addons
+* Sacred Moo can be turned into a Demon Moo with cursed water
+* Demon Moo can be turned into a Sacred Moo with sacred water
+
+## Moo Fluids
+* Prevents Fluid Cows from spawning
+* Converts any Fluid Cows that are already in the world into Fluid Moos
+* When converting it will allow any fluid, without checking if it could be obtained naturally in a fluid moo
+
+## Waila
+* Allows you to see the information about the moos
