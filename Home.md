@@ -1,7 +1,7 @@
 Welcome to the MiniMoos wiki!
 
 # Features
-## No Addons
+## General
 * Fluid Moos that can have any fluid
 * Demon & Sacred Moos, they give items to increase the stats of fluid moos
 * Mini Wheat to breed them (useless without Tinker's Contruct Addon)
