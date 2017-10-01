@@ -4,7 +4,7 @@ Welcome to the MiniMoos wiki!
 ## General
 * Fluid Moos that can have any fluid
 * Demon & Sacred Moos, they give items to increase the stats of fluid moos
-* Mini Wheat to breed them (useless without Tinker's Contruct Addon)
+* Mini Wheat to breed them, made with wheat and blaze powder (can only attract without Tinker's Contruct Addon)
 * They can be healed with Golden Apples
 * Fluids can have their temperature adapted and spawn rate configured
 * Fluid Temperatures below water (300) only spawn in the end
@@ -17,7 +17,7 @@ Welcome to the MiniMoos wiki!
 * The Fool Moo can be turned off or on (Feature inspired by foolcraft)
 * Fluid Moos are named based on their fluids
 
-## Tinker's Contruct
+## Tinker's Construct
 * Allows cows to be breed to give alloy fluids (it only works with alloys that only require 2 fluids)
 * Alloy fluids can be disabled from spawning in the world
 
