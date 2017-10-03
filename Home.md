@@ -18,8 +18,10 @@ Welcome to the MiniMoos wiki!
 * Fluid Moos are named based on their fluids
 
 ## Tinker's Construct
-* Allows cows to be breed to give alloy fluids (it only works with alloys that only require 2 fluids)
+* Allows cows to be breed to give alloy fluids (it only works with alloys that only require 2 fluids) *
 * Alloy fluids can be disabled from spawning in the world
+
+_**\* Note that you can only breed cows that can yield an alloy result. For example, breeding a water cow with a lava cow will give a obsidian cow**_
 
 ## Mine Factory Reloaded
 * Works with the Rancher, the fluids go directly into the tank of the rancher (it doesn't work with buckets)
