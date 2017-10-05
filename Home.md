@@ -17,6 +17,8 @@ Welcome to the MiniMoos wiki!
 * The Fool Moo can be turned off or on (Feature inspired by foolcraft)
 * Fluid Moos are named based on their fluids
 
+_**Note, some fluids might not spawn independently of the configuration, this is because they can't generate a bucket or non-bugged bucket with that fluid.**_
+
 ## Tinker's Construct
 * Allows cows to be breed to give alloy fluids (it only works with alloys that only require 2 fluids) *
 * Alloy fluids can be disabled from spawning in the world
