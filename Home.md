@@ -4,13 +4,13 @@ Welcome to the MiniMoos wiki!
 ## General
 * Fluid Moos that can have any fluid
 * Demon & Sacred Moos, they give items to increase the stats of fluid moos
-* Mini Wheat to breed them, made with wheat and blaze powder (can only attract without Tinker's Contruct Addon)
+* Mini Wheat to breed them, made with wheat and blaze powder (can only attract without Tinker's Construct Addon)
 * They can be healed with Golden Apples
 * Fluids can have their temperature adapted and spawn rate configured
 * Fluid Temperatures below water (300) only spawn in the end
 * Fluid Temperatures above or equal to lava (1300) only spawn in the nether
 * Fluid Temperatures between those two spawn in the overworld.
-* Demon Moo spawn in the nether and Sacred Moo in the overworld.
+* Demon Moo spawns in the nether and Sacred Moo in the overworld. _(They are different entities from the fluid moo)_
 * The max stats can be configured
 * There is a gamerule "spawnMiniMoos" that can be used to turn off their spawn.
 * The max delay and if they spawn ready to be milked can also be configured
