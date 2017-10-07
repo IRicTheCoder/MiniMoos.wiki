@@ -7,7 +7,7 @@ The stat **Quantity** defines the number of buckets a moo can give, each quantit
 
 The stat **Efficiency** reduces the delay it takes for them to get milked, the normal delay is divided by the efficiency level. _(default limit is 4)_
 
-# How to obtain Golden Essences and Demon Souls
+# Obtaining Golden Essences and Demon Souls
 **Golden Essence** is obtained by killing Sacred Moos with a 10% chance of drop (Twice as much as a wither skull). Killing the moo with looting will give one extra item per looting level. _(Looting III will give 3 extra essences)_
 
 Sacred Moos spawn on the Overworld and their rate can be adjusted on the config
