@@ -16,3 +16,7 @@ Sacred Moos spawn on the Overworld and their rate can be adjusted on the config
 
 Sacred Moos spawn on the Nether and their rate can be adjusted on the config
 
+_**Note: They will not function in a rancher and cannot be breed**_
+
+# Farming the Special Moos
+If you have a mod with an auto spawner installed, you could use it to farm this moos, otherwise, you will have to find them.
