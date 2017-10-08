@@ -6,3 +6,8 @@ You need mini wheat to breed cows, and if breeding is disabled, mini wheat serve
 Breeding works the same as creating alloys in a smeltery from tinkers. So you will need two compatible moos that can result in an alloy. (This only works with alloys that require only 2 fluids to be made).
 
 An example would be breeding a water moo with a lava moo, resulting in a Baby Obsidian Moo.
+
+# Forsaken Breeding
+Forsaken moos drop **Forsaken Fruit** on kill, those fruits have a 40% chance of dropping and drop from 1 to 3 items (Looting does not affect this drops).
+
+**Forsaken Fruits** are used to make sacred or demon moos to have babies. Feed it to one moo and it will yield a baby, with a 25% failing chance (configurable). (Yes those moos are hermaphrodites and do not need a partner to reproduce)
