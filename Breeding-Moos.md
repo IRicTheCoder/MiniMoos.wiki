@@ -11,3 +11,5 @@ An example would be breeding a water moo with a lava moo, resulting in a Baby Ob
 Forsaken moos drop **Forsaken Fruit** on kill, those fruits have a 40% chance of dropping and drop from 1 to 3 items (Looting does not affect this drops).
 
 **Forsaken Fruits** are used to make sacred or demon moos to have babies. Feed it to one moo and it will yield a baby, with a 25% failing chance (configurable). (Yes those moos are hermaphrodites and do not need a partner to reproduce)
+
+_Forsaken Moos can be found roaming in the End_
