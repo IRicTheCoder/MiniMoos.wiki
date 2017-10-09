@@ -2,7 +2,7 @@
 ## General
 * Fluid Moos that can have any fluid
 * Demon & Sacred Moos, they give items to increase the stats of fluid moos
-* Mini Wheat to breed them, made with wheat and blaze powder (can only attract without Tinker's Construct Addon)
+* Mini Wheat attracts them, made with wheat and blaze powder
 * They can be healed with Golden Apples
 * Fluids can have their temperature adapted and spawn rate configured
 * Fluid Temperatures below water (300) only spawn in the end
@@ -18,7 +18,8 @@
 _**Note, some fluids might not spawn independently of the configuration, this is because they can't generate a bucket or non-bugged bucket with that fluid.**_
 
 ## Tinker's Construct
-* Allows cows to be breed to give alloy fluids (it only works with alloys that only require 2 fluids) *
+* Allows moos to be breed to give alloy fluids (it only works with alloys that only require 2 fluids) *
+* Uses mini wheat to breed them.
 * Alloy fluids can be disabled from spawning in the world
 
 _**\* Note that you can only breed cows that can yield an alloy result. For example, breeding a water cow with a lava cow will give an obsidian cow**_
