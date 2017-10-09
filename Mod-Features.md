@@ -18,7 +18,7 @@
 _**Note, some fluids might not spawn independently of the configuration, this is because they can't generate a bucket or non-bugged bucket with that fluid.**_
 
 ## Tinker's Construct
-* Allows moos to be breed to give alloy fluids (it only works with alloys that only require 2 fluids) *
+* Allows moos to be breed to give alloy fluids *
 * Uses mini wheat to breed them.
 * Alloy fluids can be disabled from spawning in the world
 
