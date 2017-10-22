@@ -16,7 +16,7 @@ Sacred Moos spawn on the Overworld and their rate can be adjusted on the config
 
 **Demon Soul** is obtained by killing Demon Moos with a 10% chance of drop (Twice as much as a wither skull). Killing the moo with looting will give one extra item per looting level. _(Looting III will give 3 extra souls)_
 
-Sacred Moos spawn on the Nether and their rate can be adjusted on the config
+Demon Moos spawn on the Nether and their rate can be adjusted on the config
 
 _**Note: They will not function in a rancher and cannot be breed**_
 
