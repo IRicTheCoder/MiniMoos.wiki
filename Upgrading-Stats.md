@@ -18,7 +18,7 @@ Sacred Moos spawn on the Overworld and their rate can be adjusted on the config
 
 Demon Moos spawn on the Nether and their rate can be adjusted on the config
 
-_**Note: They will not function in a rancher and cannot be breed**_
+_**Note: They will not function in a rancher, but can be breed as of version 1.3**_
 
 > _**Added on version:** 1.0_
 
