@@ -16,4 +16,4 @@ Forsaken moos drop **Forsaken Fruit** on kill, those fruits have a 40% chance of
 
 _Forsaken Moos can be found roaming in the End_
 
-> _**Added on version:** Not Yet Implemented_
+> _**Added on version:** 1.3_
