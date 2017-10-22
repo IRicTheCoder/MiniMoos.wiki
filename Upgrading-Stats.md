@@ -23,6 +23,12 @@ _**Note: They will not function in a rancher and cannot be breed**_
 > _**Added on version:** 1.0_
 
 # Farming the Special Moos
-If you have a mod with an auto spawner installed, you could use it to farm this moos, otherwise, you will have to find them.
+## With Spawners
+If you have a mod with an auto spawner installed, you could use it to farm this moos.
 
 > _**Added on version:** 1.0_
+
+## With Forsaken Breeding
+You can find all the information on this [here](https://github.com/RicardoTheCoder/MiniMoos/wiki/Breeding-Moos)
+
+> _**Added on version:** 1.3_
