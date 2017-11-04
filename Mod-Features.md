@@ -24,6 +24,7 @@
 * Halloween Moos can spawn all year but in a much lower rate **(Version 1.3)**
 * Fluid Moos are named based on their fluids
 * Fluid Moo Catalogue to help keep track of the moos you have **(Version 1.3)**
+* Removes duplicated moos, will spam a "skipping entity with id" warning, should stop spamming after the world gets clean of duplicated moos**(Version 1.4)**
 
 _**Note, some fluids might not spawn independently of the configuration, this is because they can't generate a bucket or non-bugged bucket with that fluid.**_
 
