@@ -56,8 +56,15 @@ _**Note, some fluids might not spawn independently of the configuration, this is
 * Information can now be turned off in the config **(Version 1.3)**
 
 ## Avaritia **(Version 1.3)**
-* The avaritia expansion can be turned off
+* The avaritia expansion can be turned off or on (comes on by default)
 * Will register a new fluid called "Liquified Neutronium"
 * This fluid won't spawn naturally
 * You will have to feed pile of neutron to a fluid moo in order to get this new fluid
-* **(WITH THINKERS)** This fluid can be cast in a basin into a Neutronium Block (They take a long time to cast and require 6 buckets of the fluid)
+* **(WITH TINKERS)** This fluid can be cast in a basin into a Neutronium Block (They take a long time to cast and require 6 buckets of the fluid)
+
+## Iskallium Reactors **(Version 1.4)**
+* The iskallium reactors expansion can be turned off or on (comes off by default)
+* Will register a new fluid called "Liquid Iskallium"
+* This fluid won't spawn naturally
+* You will have to feed iskallium essence to a fluid moo in order to get this new fluid
+* **(WITH TINKERS)** This fluid can be cast in a basin into a Iskallium Block
